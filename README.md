@@ -2,6 +2,8 @@
 
 # FollowThrough
 
+[![CI](https://github.com/daanialmirza5/followthrough-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/daanialmirza5/followthrough-agent/actions/workflows/ci.yml)
+
 ### Meetings end. Work begins.
 
 **A voice-first meeting-to-execution agent.** Speak your meeting with Wispr Flow. FollowThrough extracts decisions, owners and deadlines, catches when the team quietly reverses a past decision, and executes the follow-up, but only after you approve.
